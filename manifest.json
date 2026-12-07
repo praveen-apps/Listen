@@ -1,0 +1,20 @@
+{
+  "name": "Vynl",
+  "short_name": "Vynl",
+  "description": "Your personal YouTube music library.",
+  "start_url": "/Listen/",
+  "scope": "/Listen/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["entertainment", "music"],
+  "icons": [
+    {
+      "src": "https://i.imgur.com/8WYQ04i.jpeg",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
